@@ -8,7 +8,7 @@
             {% endfor %}
         </div>
         
-        {{ s_paginator(2) }}
+        {{ s_paginator(3) }}
     </div>
 
     {% include '../common/sidebar.swig' %}
